@@ -1,12 +1,13 @@
 # Nineteen Stairs: Sixty Years in Klang
 
-`nineteen-stairs-game.html` is the whole game in one offline file. Four stages can be played: 2027, 2034, 2042 and 2050, with the years between them. The earlier card-based version is in `../sixty-years`.
+`nineteen-stairs-game.html` is the whole game in one offline file. Six stages can be played: 2027, 2034, 2042, 2050, 2058 and 2066, with the years between them. The earlier card-based version is in `../sixty-years`.
 
 Run `./build.sh` after changing anything in `src/`:
 
 - `0head.html`: page and styles
 - `1data.js`: people, 2027 scenes, 2027 to 2033
 - `2later.js`: 2034, 2042 and 2050 scenes, jobs on offer, orders for each jump
+- `2zlast.js`: the same for 2058 and 2066
 - `3sim.js`: the rules, with no drawing in them
 - `4view.js`: the building, dragging, sound and music
 - `5ui.js`: buttons, sheets and the clock
